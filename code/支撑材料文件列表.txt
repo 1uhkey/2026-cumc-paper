@@ -1,0 +1,38 @@
+﻿支撑材料的文件列表：
+
+1. 数据/MATLAB核验输入/installed_linprog_run/q1_matlab_independently_built_matrices.mat
+2. 数据/MATLAB核验输入/q1_python_reference_vector.csv
+3. 数据/MATLAB核验输入/representative_lp_cases.mat
+4. 数据/selection_frozen_before_validation.json
+5. 数据/历史对照摘要/fixed_q3_k17_always.json
+6. 数据/历史对照摘要/fixed_q3_selective_a0.8_k1.json
+7. 数据/历史对照摘要/variable_q3_k17_always.json
+8. 数据/历史对照摘要/variable_q3_selective_a0.8_k1.json
+9. 数据/四问主方案参数.json
+10. 数据/结果数据/fixed_q2_a0.8_none.json
+11. 数据/结果数据/fixed_q2_a0.8_none_trace.npz
+12. 数据/结果数据/fixed_q3_k17_selective.json
+13. 数据/结果数据/fixed_q3_k17_selective_contracts.npz
+14. 数据/结果数据/fixed_q3_k17_selective_trace.npz
+15. 数据/结果数据/variable_q2_a0.8_none.json
+16. 数据/结果数据/variable_q2_a0.8_none_trace.npz
+17. 数据/结果数据/variable_q3_k17_selective.json
+18. 数据/结果数据/variable_q3_k17_selective_contracts.npz
+19. 数据/结果数据/variable_q3_k17_selective_trace.npz
+20. 数据/结果数据/第一问_确定性LP解.npz
+21. 数据/训练段112候选费用.csv
+22. 数据/验证比较与置信区间.json
+23. 程序/experiments.py
+24. 程序/figures.py
+25. 程序/main.py
+26. 程序/requirements.txt
+27. 程序/run_native_microgrid_checks.m
+28. 程序/run_numerical_review.m
+29. 程序/导出五份结果.py
+30. 程序/核对结果文件.py
+31. 结果文件/result1.xlsx
+32. 结果文件/result2.xlsx
+33. 结果文件/result3.xlsx
+34. 结果文件/result4-2.xlsx
+35. 结果文件/result4-3.xlsx
+36.AI工具使用说明.pdf

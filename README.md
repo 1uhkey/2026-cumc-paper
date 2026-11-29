@@ -107,16 +107,25 @@ $$
 ```
 2026CUMC/
 ├─ README.md
+├─ code/                   # 源码（89 KB，纯文本，可在线逐行阅读）
+│  ├─ main.py              # 主实验：四问滚动策略回测
+│  ├─ experiments.py       # 训练段 / 验证段分段实验
+│  ├─ figures.py           # 生成论文插图
+│  ├─ 导出五份结果.py      # 从原题附件导出 result1—result4-3
+│  ├─ 核对结果文件.py      # 结果一致性校验
+│  ├─ run_*.m              # MATLAB 校验与数值复核
+│  ├─ requirements.txt
+│  └─ params/              # 冻结参数、选参记录与候选费用
 ├─ 我的论文.pdf            # 论文全文（含模型、结果与附录代码）
-├─ 我的支撑材料.rar        # 代码、数据与中间结果
+├─ 我的支撑材料.rar        # 完整数据与中间结果（二进制，需下载）
 └─ AI工具使用详情.pdf      # 按赛事要求披露的 AI 工具使用说明
 ```
 
 ## 复现
 
-1. 解压 `我的支撑材料.rar`
-2. 安装依赖：Python 3 + `numpy` / `scipy` / `pandas` / `matplotlib`；部分校验脚本为 MATLAB
-3. 先跑问题一的 LP 与对偶校验，再按 2—4 月训练、5—12 月验证的顺序跑滚动回测
+1. **读代码**：`code/` 里是纯文本源码，GitHub 上可直接查看与搜索，说明见 [code/README.md](code/README.md)
+2. **读数据**：`.npz` 轨迹、`.xlsx` 结果表、`.mat` 核验输入在 `我的支撑材料.rar` 内，解压后与 `code/README.md` 中的路径一致
+3. 安装依赖后按 `main.py` → `experiments.py` → `figures.py` → `导出五份结果.py` 的顺序运行
 4. 参数在训练段冻结后进入验证段，不得依据验证表现重选
 
 ## 局限
@@ -126,9 +135,12 @@ $$
 ## 许可
 
 - 论文与图表：[CC BY-NC 4.0](LICENSE-PAPER.md) —— 可自由转载、演绎，需署名且不得用于商业目的
-- 代码（`我的支撑材料.rar` 内）：[MIT](LICENSE)
+- 代码（`code/` 与 `我的支撑材料.rar` 内）：[MIT](LICENSE)
 
 ## 参与者
-**1uhkey**:建模、编程、论文撰写
-**Cuizhanhao**:建模、编程、论文撰写
-**KuGua-Gu**:建模、编程、论文撰写
+
+**1uhkey**：建模、编程、论文撰写
+
+**Cuizhanhao**：建模、编程、论文撰写
+
+**KuGua-Gu**：建模、编程、论文撰写

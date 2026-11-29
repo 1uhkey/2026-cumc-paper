@@ -1,0 +1,72 @@
+{
+  "version": "2026-09-11-economic-frozen-v1",
+  "selection_period": [
+    "2025-02-01",
+    "2025-04-30"
+  ],
+  "validation_period": [
+    "2025-05-01",
+    "2025-12-31"
+  ],
+  "research_status": "retrospective, not blind",
+  "selection_objective": "actual total cash including emergency cost; no terminal inventory correction in ranking",
+  "q1": {
+    "model": "deterministic LP",
+    "initial_final_soc": 6000,
+    "verified_cost": 35126.948589289634
+  },
+  "q2": {
+    "kind": 0,
+    "volatile": false,
+    "alpha": 0.8,
+    "rho": 0,
+    "adjustment": "none"
+  },
+  "q4_q2": {
+    "kind": 0,
+    "volatile": true,
+    "alpha": 0.8,
+    "rho": 0,
+    "adjustment": "none"
+  },
+  "fixed_parameters": {
+    "rho": 0,
+    "history_days": 28,
+    "scenario_count": 12,
+    "planning_terminal_multiplier": 1,
+    "feedback_multiplier": 1,
+    "refund": false,
+    "current_slot_observations": "zero-delay approximation"
+  },
+  "validation_used_for_retuning": false,
+  "q3": {
+    "kind": 1,
+    "volatile": false,
+    "rank": 17,
+    "alpha": 0.5892857142857143,
+    "alpha_fraction": "33/56",
+    "alpha_interval_open_closed": [
+      0.5714285714285714,
+      0.6071428571428571
+    ],
+    "rho": 0,
+    "adjustment": "selective",
+    "planning_terminal_multiplier": 1,
+    "equivalent_alpha_for_paper": 0.6
+  },
+  "q4_q3": {
+    "kind": 1,
+    "volatile": true,
+    "rank": 17,
+    "alpha": 0.5892857142857143,
+    "alpha_fraction": "33/56",
+    "alpha_interval_open_closed": [
+      0.5714285714285714,
+      0.6071428571428571
+    ],
+    "rho": 0,
+    "adjustment": "selective",
+    "planning_terminal_multiplier": 1,
+    "equivalent_alpha_for_paper": 0.6
+  }
+}

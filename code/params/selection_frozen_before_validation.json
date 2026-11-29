@@ -1,0 +1,24 @@
+{
+  "frozen_at": "2026-09-11T12:59:58.480558",
+  "selection": {
+    "fixed": {
+      "name": "fixed_k17_selective",
+      "rank": 17,
+      "alpha_representative": 0.5892857142857143,
+      "mode": "selective",
+      "cost": 3825391.424138341,
+      "end_soc": 5676.913514464867,
+      "emergency_kWh": 9592.232820732184
+    },
+    "variable": {
+      "name": "variable_k17_selective",
+      "rank": 17,
+      "alpha_representative": 0.5892857142857143,
+      "mode": "selective",
+      "cost": 3762819.597662027,
+      "end_soc": 5718.388709269616,
+      "emergency_kWh": 10467.9301689151
+    }
+  },
+  "criterion": "Feb-Apr actual cash only; validation cannot change this file."
+}
