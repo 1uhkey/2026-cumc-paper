@@ -1,0 +1,9 @@
+# 与正式版重复的副本
+我的论文 - 副本.pdf
+
+# Office 临时锁文件、系统杂项
+~$*
+Thumbs.db
+.DS_Store
+desktop.ini
+*.tmp
